@@ -1,0 +1,14 @@
+#!/bin/bash
+APP_DIR="$(cd -- "$(dirname -- "$0")" && pwd)" || exit 1
+cd -- "$APP_DIR" || exit 1
+if [ ! -x .venv/bin/python ]; then
+    echo "Follow the setup steps in README.md first."
+    read -r -p "Press Return to close..."
+    exit 1
+fi
+.venv/bin/python -u dab_tracking.py "$@"
+app_status=$?
+if [ "$app_status" -ne 0 ]; then
+    read -r -p "Press Return to close..."
+fi
+exit "$app_status"
