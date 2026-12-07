@@ -12,7 +12,7 @@ MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/holistic_landmarke
              "holistic_landmarker/float16/1/holistic_landmarker.task")
 WINDOW = "Jinjja Tracking"
 FOLDER = Path(__file__).resolve().parent
-SOUNDS = {"CHIN": FOLDER / "chin.MP3", "JAW": FOLDER / "jaw.MP3", "JINJJA": FOLDER / "jinjja.MP3"}
+SOUNDS = {"CHIN": FOLDER / "sounds/chin.MP3", "JAW": FOLDER / "sounds/jaw.MP3", "JINJJA": FOLDER / "sounds/jinjja.MP3"}
 
 # Face landmark numbers
 CHIN = 152    # bottom of the chin
